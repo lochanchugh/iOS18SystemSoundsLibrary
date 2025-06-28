@@ -1,0 +1,137 @@
+[
+    {
+        "id": 1000,
+        "fileName": "new-mail.caf",
+        "category": "MailReceived"
+    },
+    {
+        "id": 1001,
+        "fileName": "mail-sent.caf",
+        "category": "MailSent"
+    },
+    {
+        "id": 1002,
+        "fileName": "Voicemail.caf",
+        "category": "VoicemailReceived"
+    },
+    {
+        "id": 1003,
+        "fileName": "ReceivedMessage.caf",
+        "category": "SMSReceived"
+    },
+    {
+        "id": 1004,
+        "fileName": "SentMessage.caf",
+        "category": "SMSSent"
+    },
+    {
+        "id": 1005,
+        "fileName": "alarm.caf",
+        "category": "CalendarAlert"
+    },
+    {
+        "id": 1006,
+        "fileName": "low_power.caf",
+        "category": "LowPower"
+    },
+    {
+        "id": 1007,
+        "fileName": "sms-received1.caf",
+        "category": "SMSReceived_Alert"
+    },
+    {
+        "id": 1008,
+        "fileName": "sms-received2.caf",
+        "category": "SMSReceived_Alert"
+    },
+    {
+        "id": 1009,
+        "fileName": "sms-received3.caf",
+        "category": "SMSReceived_Alert"
+    },
+    {
+        "id": 1010,
+        "fileName": "sms-received4.caf",
+        "category": "SMSReceived_Alert"
+    },
+    {
+        "id": 1104,
+        "fileName": "Tock.caf",
+        "category": "KeyPressed"
+    },
+    {
+        "id": 1105,
+        "fileName": "Tock.caf",
+        "category": "KeyPressed"
+    },
+    {
+        "id": 1106,
+        "fileName": "beep-beep.caf",
+        "category": "ConnectedToPower"
+    },
+    {
+        "id": 1107,
+        "fileName": "RingerChanged.caf",
+        "category": "RingerSwitchIndication"
+    },
+    {
+        "id": 1108,
+        "fileName": "photoShutter.caf",
+        "category": "CameraShutter"
+    },
+    {
+        "id": 1110,
+        "fileName": "jbl_begin.caf",
+        "category": "JBL_Begin"
+    },
+    {
+        "id": 1111,
+        "fileName": "jbl_confirm.caf",
+        "category": "JBL_Confirm"
+    },
+    {
+        "id": 1112,
+        "fileName": "jbl_cancel.caf",
+        "category": "JBL_Cancel"
+    },
+    {
+        "id": 1113,
+        "fileName": "begin_record.caf",
+        "category": "BeginRecording"
+    },
+    {
+        "id": 1114,
+        "fileName": "end_record.caf",
+        "category": "EndRecording"
+    },
+    {
+        "id": 1150,
+        "fileName": "vc~invitation-accepted.caf",
+        "category": "VCInvitationAccepted"
+    },
+    {
+        "id": 1151,
+        "fileName": "vc~ringing.caf",
+        "category": "VCRinging"
+    },
+    {
+        "id": 1152,
+        "fileName": "vc~ended.caf",
+        "category": "VCEnded"
+    },
+    {
+        "id": 1200,
+        "fileName": "dtmf-0.caf",
+        "category": "TouchTone"
+    },
+    {
+        "id": 1201,
+        "fileName": "dtmf-1.caf",
+        "category": "TouchTone"
+    },
+    {
+        "id": 1202,
+        "fileName": "dtmf-2.caf",
+        "category": "TouchTone"
+    }
+]
